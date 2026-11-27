@@ -93,6 +93,32 @@ a {
     span.cl53{font-size:16pt;color:#990000;}
     span.cl52{font-size:13pt;color:#000000;}
     p.cl6 {font-size:13pt;color:#ff0000;}
+  
+    /* スマートフォン対応：PCの表示は従来通り */
+    @media screen and (max-width: 800px) {
+      *, *::before, *::after { box-sizing: border-box; }
+      .page, .message-area { width: 100%; max-width: 800px; padding: 0 12px; }
+      .page table, .message-area table { width: 100%; max-width: 100%; }
+      td { overflow-wrap: anywhere; }
+      img { max-width: 100%; height: auto; }
+      .header-table td { width: auto; }
+      .books-table td:first-child[width="30"] { width: 12px; }
+      .books-table td[width="400"], .books-table td[width="270"] { display: block; width: auto; }
+      .books-table tr:has(> td[width="400"]) { display: block; padding-left: 12px; }
+      .books-table tr:has(> td[width="400"]) > td:first-child,
+      .books-table tr:has(> td[width="335"]) { display: none; }
+      .books-table td[height] { height: auto; padding-top: 12px; }
+      .extras-table, .extras-table tbody, .extras-table tr, .extras-table td,
+      .footer-table, .footer-table > tbody, .footer-table > tbody > tr,
+      .footer-table > tbody > tr > td { display: block; width: 100%; height: auto; }
+      .extras-table td:empty { display: none; }
+      .footer-table > tbody > tr > td { margin-bottom: 16px; }
+      .footer-table img { display: block; margin: 0 auto; }
+      .footer-table img[src="space.gif"] { display: none; }
+      .exit-table { max-width: 200px !important; margin: 0 auto; }
+      .message-area div[style*="24px"] { font-size: 20px !important; line-height: 1.7 !important; }
+      a { overflow-wrap: anywhere; }
+    }
   </style>
 
 </head>
@@ -104,7 +130,7 @@ a {
 <table class="main-table" width="750" style="border:0;">
 <tr>
  <td colspan="2">
-  <table width="700" style="border:0;">
+  <table class="header-table" width="700" style="border:0;">
    <tr>
 
 
@@ -118,7 +144,7 @@ a {
   </tr>
  </table> 
 
-  <table width="700" style="border:0;">
+  <table class="books-table" width="700" style="border:0;">
 
 
    <tr>
@@ -149,18 +175,20 @@ a {
    </tr> 
    <tr>
    <td width="30"></td>
-   <td colspan="3" >　　　　<a href="sensou/senso_links.htm"><span class="cl51">戦争を語り継ごう</a></span>　<span class="cl51">全国の戦争体験記を収録したホームページの保存記録</span></td>
+   <td colspan="3" >　　　　<a href="sensou/senso_links.htm"><span class="cl51">戦争を語り継ごう</span></a>　<span class="cl51">全国の戦争体験記を収録したホームページの保存記録</span></td>
    </tr>
    <tr>
      <td width="30"></td>
-     <td colspan="3" ><span class="cl51">　　　　収録数：日本版３７４　英語版３０　　　　参考サーバー：<a href="http://web.archive.org/web/" target="_blank" rel="noopener" ><span style="color:#990000;">archive.org</a></span></td>
+     <td colspan="3" ><span class="cl51">　　　　収録数：日本版３７４　英語版３０　　　　参考サーバー：<a href="http://web.archive.org/web/" target="_blank" rel="noopener" ><span style="color:#990000;">archive.org</span></a></td>
    </tr> 
 
 
 
    <tr>
    <td width="30"></td>
-   <td height="30" colspan="2" valign="bottom"><span style="color:#006400; font-size:23px;">●</span><span style="color:#006400; font-size:23px;">船越家書斎</span></td>
+   <td height="30" colspan="2" valign="bottom"><span style="color:#006400; font-size:23px;">●</span>
+<span style="color:#006400; font-size:23px;">船越家書斎</span>
+   </td>
    </tr> 
    <tr>
    <td width="30"></td>
@@ -205,7 +233,7 @@ a {
 
 <tr>
  <td valign="bottom">
-  <table width="670" style="border:0;">
+  <table class="extras-table" width="670" style="border:0;">
    <tr>
     <td width="220"  height="70" valign="bottom">
      <!-- 著書：世界の街角　撮影者：船越邦治 -->
@@ -237,13 +265,13 @@ a {
 
 <tr>
  <td colspan="2">
-   <table width="700" style="border:0;">
+   <table class="footer-table" width="700" style="border:0;">
     <tr>
     <td width="220" height="100" valign="top">
 <span style="font-size:17pt;">
 
 
-<span style=""color:#ff0000;"></span>
+<span style="color:#ff0000;"></span>
 
 店主<a href="master/masterf.htm"><span class="cl53">挨拶</span></a> 
 
@@ -252,7 +280,7 @@ a {
     </td>
     <td width="300"><img src="pic/clip_001.jpg" width="300" height="240" alt="絵"></td>
     <td>
-     <table width="180" border="1">
+     <table class="exit-table" width="180" border="1">
      <tr><td align="center">出口</td></tr>
      <tr> <td width="180" align="center">
           <a href="pass.htm"> <img src="pic/google.jpg" alt="google" width="150" height="75" style="border:0;"></a>
@@ -272,6 +300,7 @@ a {
 </tr>
 </table>
 
+</div>
 <div class="message-area">
   <div class="cl42" style="font-size:16pt; color:#000000;">
     ２００１年　８月　１日　お休処開店<br>
