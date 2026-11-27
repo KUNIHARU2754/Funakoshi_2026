@@ -57,6 +57,29 @@ body {
   margin: 28px 0 36px;
 }
 </style>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+
+@media (max-width: 850px) {
+  *, *::before, *::after { box-sizing: border-box; }
+  body { overflow-wrap: anywhere; -webkit-text-size-adjust: 100%; }
+  table { width: 100% !important; max-width: 100%; transform: none !important; }
+  td { min-width: 0; }
+  img { max-width: 100%; height: auto; }
+  div[style*="width:600px"] { width: 100% !important; }
+  span[style*="font-size"] { font-size: clamp(18px, 5.5vw, 24px) !important; }
+}
+
+@media (max-width: 850px) {
+ .fixed-buttons { position: sticky; display:flex; flex-wrap:wrap; justify-content:center; align-items:center; gap:6px 12px; padding:8px; }
+ .fixed-buttons input { font-size:18px; min-height:44px; padding:6px 16px; margin:0; }
+ .fixed-buttons span { flex-basis:100%; font-size:18px !important; }
+ .content { width:100%; padding:16px 12px 48px; font-size:18px; line-height:1.8; scroll-margin-top:110px; }
+ .content span[style*="font-size:60px"] { font-size:32px !important; }
+ .content div[style*="line-height:5%"] { line-height:1.8 !important; }
+ .content span[style*="line-height:250%"] { line-height:1.8 !important; }
+}
+</style>
 </head>
 <body>
 <div class="fixed-buttons">
