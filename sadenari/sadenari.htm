@@ -12,45 +12,38 @@
 </script>
 
 <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="robots" content="noindex, nofollow">
 <title>さでなりの独り言</title>
+<style>
+body { margin: 0; padding: 0 12px; }
+main { max-width: 700px; margin: 0 auto; padding-top: 75px; font-size: 15pt; line-height: 1.7; color: #663300; overflow-wrap: anywhere; }
+.page-header { position: fixed; top: 0; left: 0; width: 100%; min-height: 60px; background: #ffffcc url('note01.gif') repeat; z-index: 1000; display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 4px 24px; padding: 8px; box-sizing: border-box; font-size: 16pt; color: #663300; }
+.page-header a { color: inherit; }
+.author { display: flex; align-items: flex-start; gap: 25px; }
+.author img { width: 280px; max-width: 100%; height: auto; flex-shrink: 0; }
+.author-info { min-width: 0; }
+img { max-width: 100%; height: auto; }
+@media (max-width: 700px) {
+  .author { flex-direction: column; gap: 12px; }
+  .author img { align-self: center; }
+  .page-header { font-size: 14pt; gap: 4px 12px; }
+  main { padding-top: 85px; }
+}
+</style>
 </head>
 
 <body style="background-image: url('note01.gif');">
 
-<table width="700" style="margin-left:auto; margin-right:auto;">
-<tr>
-<td>
-
-<div style="
-position:fixed;
-top:0;
-left:0;
-width:100%;
-height:60px;
-background-image:url('note01.gif');
-background-repeat:repeat;
-z-index:1000;
-text-align:center;
-font-size:16pt;
-padding-top:15px;
-box-sizing:border-box;
-">
-
-<a href="../index.htm"><span style="color:#663300;">玄関に戻る</a></span><span style="color:#663300;">　　さでなりの独り言</span>
-</div>
+<header class="page-header">
+<a href="../index.htm">玄関に戻る</a><span>さでなりの独り言</span>
+</header>
 
 <!-- 本文を書くところ -->
-<table border="0" width="700" align="center">
-<tr><td>
-<div style="font-size:15pt; line-height:1.7; color:#663300;">
-<p>
-<br><br>
-<div style=" display:flex; align-items:flex-start; gap:25px;">
-  <img src="oji.jpg"
-       style="width:280px; height:auto;">
-
-  <div style="white-space:nowrap;">
+<main>
+<div class="author">
+  <img src="oji.jpg" alt="著者の写真">
+  <div class="author-info">
 　　著者：内山　貞也<br>
 　　１９１４年(大正 3年)１２月６日生誕<br>
 　　２００８年執筆<br>
@@ -302,23 +295,11 @@ box-sizing:border-box;
 　私邦治が大学受験失敗し予備校に通い始めました。夏になりクーラーが動き始めたら、私の右肩に冷気があたり、具合が悪くなりました、席を移動すればよい話ですがどうしてもその席は受講上具合が良いのです。内山伯父さんの診療所に行って、伯父さんに会うとこの事を話しました。待ってたばかりに「お！ちょうど今いい薬が入った、分けてあげるから待って」と言われ茶の間で待っていたらくれました。その数日後兄が内山伯父さんにあったら、「邦治ちゃんは元気にしているかい」と聞いてきたので兄は「元気です」と答えたらニヤとしたそうです。兄に何なんだと聞かれ、即座に私は偽薬(プラセボ)を渡された事に気づきましたがクーラー病は完全に治り学業に邁進できました。それだけ内山伯父を信用していました。<br><br>
 
 余計な事を書いてしまいました。<br><br>
-　　　　　　　　　　　　　　　　　　　　　　　　　　2026年10月4日記<br>
+<div style="text-align:right;">2026年10月4日記</div>
 
 
 
 
-</p>
-</div>
-
-<br><br><br><br><br><br>
-
-</div>
-
-
-
-</td></tr>
-</table>
-
+</main>
 </body>
 </html>
-
