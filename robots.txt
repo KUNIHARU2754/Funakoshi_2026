@@ -1,0 +1,2 @@
+User-agent: *
+Sitemap: https://kuniharu2754.github.io/Funakoshi_2026/sitemap.xml
