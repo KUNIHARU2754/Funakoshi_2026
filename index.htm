@@ -95,19 +95,28 @@ a {
     p.cl6 {font-size:13pt;color:#ff0000;}
   
     /* スマートフォン対応：PCの表示は従来通り */
-    @media screen and (max-width: 800px) {
+    @media screen and (max-width: 950px) {
       *, *::before, *::after { box-sizing: border-box; }
-      .page, .message-area { width: 100%; max-width: 800px; padding: 0 12px; }
+      .page, .message-area { width: 100%; max-width: 800px; padding: 0 12px 0 32px; }
       .page table, .message-area table { width: 100%; max-width: 100%; }
       td { overflow-wrap: anywhere; }
       img { max-width: 100%; height: auto; }
       .header-table td { width: auto; }
-      .books-table td:first-child[width="30"] { width: 12px; }
-      .books-table td[width="400"], .books-table td[width="270"] { display: block; width: auto; }
-      .books-table tr:has(> td[width="400"]) { display: block; padding-left: 12px; }
-      .books-table tr:has(> td[width="400"]) > td:first-child,
-      .books-table tr:has(> td[width="335"]) { display: none; }
-      .books-table td[height] { height: auto; padding-top: 12px; }
+      .page > .main-table, .page > .main-table > tbody,
+      .page > .main-table > tbody > tr, .page > .main-table > tbody > tr > td {
+        display: block; width: 100%;
+      }
+      .books-table, .books-table > tbody, .books-table > tbody > tr {
+        display: block; width: 100%;
+      }
+      .books-table > tbody > tr > td {
+        display: block; width: 100%; height: auto;
+        padding: 3px 0; overflow-wrap: break-word;
+      }
+      .books-table > tbody > tr > td:empty { display: none; }
+      .books-table > tbody > tr > td[height="40"],
+      .books-table > tbody > tr > td[height="30"] { padding-top: 12px; }
+      .books-table > tbody > tr > td:not([height]) { padding-left: 12px; }
       .extras-table, .extras-table tbody, .extras-table tr, .extras-table td,
       .footer-table, .footer-table > tbody, .footer-table > tbody > tr,
       .footer-table > tbody > tr > td { display: block; width: 100%; height: auto; }
